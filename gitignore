@@ -1,0 +1,14 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# data and generated outputs (large; reproducible with reproduce.sh)
+data/
+results/
+*.npz
+*.h5
+logs_*.txt
+
+# reference result tables (kept locally, not published)
+paper_results/

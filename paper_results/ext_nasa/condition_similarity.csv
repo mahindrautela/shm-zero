@@ -1,0 +1,10 @@
+layup,conditions,measurement_pairs,median_corr
+1,loaded / clamped,33,0.7744325813489978
+1,loaded / traction free,33,0.7672898898640823
+1,clamped / traction free,35,0.9867351274251942
+2,loaded / clamped,26,0.7618751462905242
+2,loaded / traction free,24,0.7590180337735553
+2,clamped / traction free,25,0.991284851969132
+3,loaded / clamped,34,0.4885641767693282
+3,loaded / traction free,32,0.459793015233076
+3,clamped / traction free,37,0.9882643516928793

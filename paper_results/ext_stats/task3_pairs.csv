@@ -1,0 +1,181 @@
+freq,a,b,acc_a,acc_b,a_only,b_only,p_mcnemar,p_holm
+40,Chronos-2,Chronos-Bolt (base),1.0,0.9642857142857143,1,0,1.0,1.0
+40,Chronos-2,MOMENT-1 (base),1.0,1.0,0,0,1.0,1.0
+40,Chronos-2,Mantis-8M,1.0,1.0,0,0,1.0,1.0
+40,Chronos-2,Moirai 2.0 (small),1.0,0.8571428571428571,4,0,0.125,1.0
+40,Chronos-2,Residual energy (physics),1.0,0.9642857142857143,1,0,1.0,1.0
+40,Chronos-2,Sundial (base),1.0,1.0,0,0,1.0,1.0
+40,Chronos-2,TTM-R2,1.0,0.9642857142857143,1,0,1.0,1.0
+40,Chronos-2,TiRex,1.0,1.0,0,0,1.0,1.0
+40,Chronos-2,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+40,Chronos-Bolt (base),MOMENT-1 (base),0.9642857142857143,1.0,0,1,1.0,1.0
+40,Chronos-Bolt (base),Mantis-8M,0.9642857142857143,1.0,0,1,1.0,1.0
+40,Chronos-Bolt (base),Moirai 2.0 (small),0.9642857142857143,0.8571428571428571,4,1,0.375,1.0
+40,Chronos-Bolt (base),Residual energy (physics),0.9642857142857143,0.9642857142857143,1,1,1.0,1.0
+40,Chronos-Bolt (base),Sundial (base),0.9642857142857143,1.0,0,1,1.0,1.0
+40,Chronos-Bolt (base),TTM-R2,0.9642857142857143,0.9642857142857143,1,1,1.0,1.0
+40,Chronos-Bolt (base),TiRex,0.9642857142857143,1.0,0,1,1.0,1.0
+40,Chronos-Bolt (base),TimesFM 2.5,0.9642857142857143,1.0,0,1,1.0,1.0
+40,MOMENT-1 (base),Mantis-8M,1.0,1.0,0,0,1.0,1.0
+40,MOMENT-1 (base),Moirai 2.0 (small),1.0,0.8571428571428571,4,0,0.125,1.0
+40,MOMENT-1 (base),Residual energy (physics),1.0,0.9642857142857143,1,0,1.0,1.0
+40,MOMENT-1 (base),Sundial (base),1.0,1.0,0,0,1.0,1.0
+40,MOMENT-1 (base),TTM-R2,1.0,0.9642857142857143,1,0,1.0,1.0
+40,MOMENT-1 (base),TiRex,1.0,1.0,0,0,1.0,1.0
+40,MOMENT-1 (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+40,Mantis-8M,Moirai 2.0 (small),1.0,0.8571428571428571,4,0,0.125,1.0
+40,Mantis-8M,Residual energy (physics),1.0,0.9642857142857143,1,0,1.0,1.0
+40,Mantis-8M,Sundial (base),1.0,1.0,0,0,1.0,1.0
+40,Mantis-8M,TTM-R2,1.0,0.9642857142857143,1,0,1.0,1.0
+40,Mantis-8M,TiRex,1.0,1.0,0,0,1.0,1.0
+40,Mantis-8M,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+40,Moirai 2.0 (small),Residual energy (physics),0.8571428571428571,0.9642857142857143,1,4,0.375,1.0
+40,Moirai 2.0 (small),Sundial (base),0.8571428571428571,1.0,0,4,0.125,1.0
+40,Moirai 2.0 (small),TTM-R2,0.8571428571428571,0.9642857142857143,1,4,0.375,1.0
+40,Moirai 2.0 (small),TiRex,0.8571428571428571,1.0,0,4,0.125,1.0
+40,Moirai 2.0 (small),TimesFM 2.5,0.8571428571428571,1.0,0,4,0.125,1.0
+40,Residual energy (physics),Sundial (base),0.9642857142857143,1.0,0,1,1.0,1.0
+40,Residual energy (physics),TTM-R2,0.9642857142857143,0.9642857142857143,1,1,1.0,1.0
+40,Residual energy (physics),TiRex,0.9642857142857143,1.0,0,1,1.0,1.0
+40,Residual energy (physics),TimesFM 2.5,0.9642857142857143,1.0,0,1,1.0,1.0
+40,Sundial (base),TTM-R2,1.0,0.9642857142857143,1,0,1.0,1.0
+40,Sundial (base),TiRex,1.0,1.0,0,0,1.0,1.0
+40,Sundial (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+40,TTM-R2,TiRex,0.9642857142857143,1.0,0,1,1.0,1.0
+40,TTM-R2,TimesFM 2.5,0.9642857142857143,1.0,0,1,1.0,1.0
+40,TiRex,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+60,Chronos-2,Chronos-Bolt (base),0.8928571428571429,1.0,0,3,0.25,1.0
+60,Chronos-2,MOMENT-1 (base),0.8928571428571429,1.0,0,3,0.25,1.0
+60,Chronos-2,Mantis-8M,0.8928571428571429,1.0,0,3,0.25,1.0
+60,Chronos-2,Moirai 2.0 (small),0.8928571428571429,0.7142857142857143,7,2,0.1796875,1.0
+60,Chronos-2,Residual energy (physics),0.8928571428571429,0.6071428571428571,10,2,0.03857421875,1.0
+60,Chronos-2,Sundial (base),0.8928571428571429,1.0,0,3,0.25,1.0
+60,Chronos-2,TTM-R2,0.8928571428571429,0.8214285714285714,5,3,0.7265625,1.0
+60,Chronos-2,TiRex,0.8928571428571429,1.0,0,3,0.25,1.0
+60,Chronos-2,TimesFM 2.5,0.8928571428571429,1.0,0,3,0.25,1.0
+60,Chronos-Bolt (base),MOMENT-1 (base),1.0,1.0,0,0,1.0,1.0
+60,Chronos-Bolt (base),Mantis-8M,1.0,1.0,0,0,1.0,1.0
+60,Chronos-Bolt (base),Moirai 2.0 (small),1.0,0.7142857142857143,8,0,0.0078125,1.0
+60,Chronos-Bolt (base),Residual energy (physics),1.0,0.6071428571428571,11,0,0.0009765625,0.16796875
+60,Chronos-Bolt (base),Sundial (base),1.0,1.0,0,0,1.0,1.0
+60,Chronos-Bolt (base),TTM-R2,1.0,0.8214285714285714,5,0,0.0625,1.0
+60,Chronos-Bolt (base),TiRex,1.0,1.0,0,0,1.0,1.0
+60,Chronos-Bolt (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+60,MOMENT-1 (base),Mantis-8M,1.0,1.0,0,0,1.0,1.0
+60,MOMENT-1 (base),Moirai 2.0 (small),1.0,0.7142857142857143,8,0,0.0078125,1.0
+60,MOMENT-1 (base),Residual energy (physics),1.0,0.6071428571428571,11,0,0.0009765625,0.16796875
+60,MOMENT-1 (base),Sundial (base),1.0,1.0,0,0,1.0,1.0
+60,MOMENT-1 (base),TTM-R2,1.0,0.8214285714285714,5,0,0.0625,1.0
+60,MOMENT-1 (base),TiRex,1.0,1.0,0,0,1.0,1.0
+60,MOMENT-1 (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+60,Mantis-8M,Moirai 2.0 (small),1.0,0.7142857142857143,8,0,0.0078125,1.0
+60,Mantis-8M,Residual energy (physics),1.0,0.6071428571428571,11,0,0.0009765625,0.16796875
+60,Mantis-8M,Sundial (base),1.0,1.0,0,0,1.0,1.0
+60,Mantis-8M,TTM-R2,1.0,0.8214285714285714,5,0,0.0625,1.0
+60,Mantis-8M,TiRex,1.0,1.0,0,0,1.0,1.0
+60,Mantis-8M,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+60,Moirai 2.0 (small),Residual energy (physics),0.7142857142857143,0.6071428571428571,7,4,0.548828125,1.0
+60,Moirai 2.0 (small),Sundial (base),0.7142857142857143,1.0,0,8,0.0078125,1.0
+60,Moirai 2.0 (small),TTM-R2,0.7142857142857143,0.8214285714285714,3,6,0.5078125,1.0
+60,Moirai 2.0 (small),TiRex,0.7142857142857143,1.0,0,8,0.0078125,1.0
+60,Moirai 2.0 (small),TimesFM 2.5,0.7142857142857143,1.0,0,8,0.0078125,1.0
+60,Residual energy (physics),Sundial (base),0.6071428571428571,1.0,0,11,0.0009765625,0.16796875
+60,Residual energy (physics),TTM-R2,0.6071428571428571,0.8214285714285714,3,9,0.14599609375,1.0
+60,Residual energy (physics),TiRex,0.6071428571428571,1.0,0,11,0.0009765625,0.16796875
+60,Residual energy (physics),TimesFM 2.5,0.6071428571428571,1.0,0,11,0.0009765625,0.16796875
+60,Sundial (base),TTM-R2,1.0,0.8214285714285714,5,0,0.0625,1.0
+60,Sundial (base),TiRex,1.0,1.0,0,0,1.0,1.0
+60,Sundial (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+60,TTM-R2,TiRex,0.8214285714285714,1.0,0,5,0.0625,1.0
+60,TTM-R2,TimesFM 2.5,0.8214285714285714,1.0,0,5,0.0625,1.0
+60,TiRex,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+80,Chronos-2,Chronos-Bolt (base),0.9285714285714286,0.9285714285714286,1,1,1.0,1.0
+80,Chronos-2,MOMENT-1 (base),0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-2,Mantis-8M,0.9285714285714286,0.9285714285714286,2,2,1.0,1.0
+80,Chronos-2,Moirai 2.0 (small),0.9285714285714286,0.6785714285714286,9,2,0.0654296875,1.0
+80,Chronos-2,Residual energy (physics),0.9285714285714286,0.25,20,1,2.09808349609375e-05,0.003650665283203125
+80,Chronos-2,Sundial (base),0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-2,TTM-R2,0.9285714285714286,0.8571428571428571,4,2,0.6875,1.0
+80,Chronos-2,TiRex,0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-2,TimesFM 2.5,0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-Bolt (base),MOMENT-1 (base),0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-Bolt (base),Mantis-8M,0.9285714285714286,0.9285714285714286,2,2,1.0,1.0
+80,Chronos-Bolt (base),Moirai 2.0 (small),0.9285714285714286,0.6785714285714286,8,1,0.0390625,1.0
+80,Chronos-Bolt (base),Residual energy (physics),0.9285714285714286,0.25,19,0,3.814697265625e-06,0.00067138671875
+80,Chronos-Bolt (base),Sundial (base),0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-Bolt (base),TTM-R2,0.9285714285714286,0.8571428571428571,4,2,0.6875,1.0
+80,Chronos-Bolt (base),TiRex,0.9285714285714286,1.0,0,2,0.5,1.0
+80,Chronos-Bolt (base),TimesFM 2.5,0.9285714285714286,1.0,0,2,0.5,1.0
+80,MOMENT-1 (base),Mantis-8M,1.0,0.9285714285714286,2,0,0.5,1.0
+80,MOMENT-1 (base),Moirai 2.0 (small),1.0,0.6785714285714286,9,0,0.00390625,0.64453125
+80,MOMENT-1 (base),Residual energy (physics),1.0,0.25,21,0,9.5367431640625e-07,0.000171661376953125
+80,MOMENT-1 (base),Sundial (base),1.0,1.0,0,0,1.0,1.0
+80,MOMENT-1 (base),TTM-R2,1.0,0.8571428571428571,4,0,0.125,1.0
+80,MOMENT-1 (base),TiRex,1.0,1.0,0,0,1.0,1.0
+80,MOMENT-1 (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+80,Mantis-8M,Moirai 2.0 (small),0.9285714285714286,0.6785714285714286,7,0,0.015625,1.0
+80,Mantis-8M,Residual energy (physics),0.9285714285714286,0.25,19,0,3.814697265625e-06,0.00067138671875
+80,Mantis-8M,Sundial (base),0.9285714285714286,1.0,0,2,0.5,1.0
+80,Mantis-8M,TTM-R2,0.9285714285714286,0.8571428571428571,3,1,0.625,1.0
+80,Mantis-8M,TiRex,0.9285714285714286,1.0,0,2,0.5,1.0
+80,Mantis-8M,TimesFM 2.5,0.9285714285714286,1.0,0,2,0.5,1.0
+80,Moirai 2.0 (small),Residual energy (physics),0.6785714285714286,0.25,13,1,0.0018310546875,0.303955078125
+80,Moirai 2.0 (small),Sundial (base),0.6785714285714286,1.0,0,9,0.00390625,0.64453125
+80,Moirai 2.0 (small),TTM-R2,0.6785714285714286,0.8571428571428571,3,8,0.2265625,1.0
+80,Moirai 2.0 (small),TiRex,0.6785714285714286,1.0,0,9,0.00390625,0.64453125
+80,Moirai 2.0 (small),TimesFM 2.5,0.6785714285714286,1.0,0,9,0.00390625,0.64453125
+80,Residual energy (physics),Sundial (base),0.25,1.0,0,21,9.5367431640625e-07,0.000171661376953125
+80,Residual energy (physics),TTM-R2,0.25,0.8571428571428571,2,19,0.00022125244140625,0.03827667236328125
+80,Residual energy (physics),TiRex,0.25,1.0,0,21,9.5367431640625e-07,0.000171661376953125
+80,Residual energy (physics),TimesFM 2.5,0.25,1.0,0,21,9.5367431640625e-07,0.000171661376953125
+80,Sundial (base),TTM-R2,1.0,0.8571428571428571,4,0,0.125,1.0
+80,Sundial (base),TiRex,1.0,1.0,0,0,1.0,1.0
+80,Sundial (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+80,TTM-R2,TiRex,0.8571428571428571,1.0,0,4,0.125,1.0
+80,TTM-R2,TimesFM 2.5,0.8571428571428571,1.0,0,4,0.125,1.0
+80,TiRex,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,Chronos-Bolt (base),1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,MOMENT-1 (base),1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,Mantis-8M,1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,Moirai 2.0 (small),1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,Residual energy (physics),1.0,0.8928571428571429,3,0,0.25,1.0
+all,Chronos-2,Sundial (base),1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,TTM-R2,1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,TiRex,1.0,1.0,0,0,1.0,1.0
+all,Chronos-2,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),MOMENT-1 (base),1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),Mantis-8M,1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),Moirai 2.0 (small),1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),Residual energy (physics),1.0,0.8928571428571429,3,0,0.25,1.0
+all,Chronos-Bolt (base),Sundial (base),1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),TTM-R2,1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),TiRex,1.0,1.0,0,0,1.0,1.0
+all,Chronos-Bolt (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,MOMENT-1 (base),Mantis-8M,1.0,1.0,0,0,1.0,1.0
+all,MOMENT-1 (base),Moirai 2.0 (small),1.0,1.0,0,0,1.0,1.0
+all,MOMENT-1 (base),Residual energy (physics),1.0,0.8928571428571429,3,0,0.25,1.0
+all,MOMENT-1 (base),Sundial (base),1.0,1.0,0,0,1.0,1.0
+all,MOMENT-1 (base),TTM-R2,1.0,1.0,0,0,1.0,1.0
+all,MOMENT-1 (base),TiRex,1.0,1.0,0,0,1.0,1.0
+all,MOMENT-1 (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,Mantis-8M,Moirai 2.0 (small),1.0,1.0,0,0,1.0,1.0
+all,Mantis-8M,Residual energy (physics),1.0,0.8928571428571429,3,0,0.25,1.0
+all,Mantis-8M,Sundial (base),1.0,1.0,0,0,1.0,1.0
+all,Mantis-8M,TTM-R2,1.0,1.0,0,0,1.0,1.0
+all,Mantis-8M,TiRex,1.0,1.0,0,0,1.0,1.0
+all,Mantis-8M,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,Moirai 2.0 (small),Residual energy (physics),1.0,0.8928571428571429,3,0,0.25,1.0
+all,Moirai 2.0 (small),Sundial (base),1.0,1.0,0,0,1.0,1.0
+all,Moirai 2.0 (small),TTM-R2,1.0,1.0,0,0,1.0,1.0
+all,Moirai 2.0 (small),TiRex,1.0,1.0,0,0,1.0,1.0
+all,Moirai 2.0 (small),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,Residual energy (physics),Sundial (base),0.8928571428571429,1.0,0,3,0.25,1.0
+all,Residual energy (physics),TTM-R2,0.8928571428571429,1.0,0,3,0.25,1.0
+all,Residual energy (physics),TiRex,0.8928571428571429,1.0,0,3,0.25,1.0
+all,Residual energy (physics),TimesFM 2.5,0.8928571428571429,1.0,0,3,0.25,1.0
+all,Sundial (base),TTM-R2,1.0,1.0,0,0,1.0,1.0
+all,Sundial (base),TiRex,1.0,1.0,0,0,1.0,1.0
+all,Sundial (base),TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,TTM-R2,TiRex,1.0,1.0,0,0,1.0,1.0
+all,TTM-R2,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0
+all,TiRex,TimesFM 2.5,1.0,1.0,0,0,1.0,1.0

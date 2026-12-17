@@ -1,0 +1,172 @@
+data,model,device,seconds,signals,dim
+embeddings/gwtcw,Chronos-2,cpu,6.1603124141693115,624.0,768.0
+embeddings/gwtcw,Chronos-Bolt (base),cpu,4.053547620773315,624.0,768.0
+embeddings/gwtcw,MOMENT-1 (base),cpu,36.64667081832886,6240.0,768.0
+embeddings/gwtcw,Mantis-8M,cpu,9.836738109588623,6240.0,256.0
+embeddings/gwtcw,TTM-R2,cpu,4.345012664794922,6240.0,384.0
+embeddings/gwtcw,TiRex,cpu,66.97374987602234,624.0,6144.0
+embeddings/gwtcw,TimesFM 2.5,mps,1.6946721076965332,624.0,1280.0
+embeddings/gwtcw,Moirai 2.0 (small),cpu,2.237330675125122,624.0,384.0
+embeddings/gwtcw,Sundial (base),mps,1.1312634944915771,624.0,768.0
+embeddings/nasa,Chronos-2,cpu,136.29036402702332,15624.0,768.0
+embeddings/nasa,Chronos-Bolt (base),cpu,83.8459210395813,15624.0,768.0
+embeddings/nasa,TiRex,cpu,1440.3201999664307,15624.0,6144.0
+embeddings/nasa,MOMENT-1 (base),cpu,213.64751291275024,15624.0,1536.0
+embeddings/nasa,Mantis-8M,cpu,49.074479818344116,15624.0,512.0
+embeddings/nasa,TTM-R2,cpu,11.367897033691406,15624.0,384.0
+embeddings/nasa,TimesFM 2.5,mps,34.361567974090576,15624.0,1280.0
+embeddings/nasa,Sundial (base),mps,22.55413794517517,15624.0,768.0
+embeddings/nasa,Moirai 2.0 (small),cpu,65.62256717681885,15624.0,384.0
+embeddings/nasa_ext/layup1_bc1,Sundial (base),mps,29.83792805671692,13608.0,768.0
+embeddings/nasa_ext/layup1_bc1,Chronos-2,mps,,,
+embeddings/nasa_ext/layup1_bc1,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup1_bc1,TiRex,mps,,,
+embeddings/nasa_ext/layup1_bc1,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup1_bc1,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup1_bc1,TTM-R2,mps,,,
+embeddings/nasa_ext/layup1_bc1,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup1_bc1,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup1_bc2,Sundial (base),mps,23.14273428916931,10584.0,768.0
+embeddings/nasa_ext/layup1_bc2,Chronos-2,mps,,,
+embeddings/nasa_ext/layup1_bc2,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup1_bc2,TiRex,mps,,,
+embeddings/nasa_ext/layup1_bc2,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup1_bc2,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup1_bc2,TTM-R2,mps,,,
+embeddings/nasa_ext/layup1_bc2,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup1_bc2,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup1_bc3,Sundial (base),mps,22.197560787200928,10080.0,768.0
+embeddings/nasa_ext/layup1_bc3,Chronos-2,mps,,,
+embeddings/nasa_ext/layup1_bc3,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup1_bc3,TiRex,mps,,,
+embeddings/nasa_ext/layup1_bc3,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup1_bc3,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup1_bc3,TTM-R2,mps,,,
+embeddings/nasa_ext/layup1_bc3,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup1_bc3,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup2_bc1,Chronos-2,mps,,,
+embeddings/nasa_ext/layup2_bc1,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup2_bc1,TiRex,mps,,,
+embeddings/nasa_ext/layup2_bc1,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup2_bc1,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup2_bc1,TTM-R2,mps,,,
+embeddings/nasa_ext/layup2_bc1,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup2_bc1,Sundial (base),mps,,,
+embeddings/nasa_ext/layup2_bc1,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup2_bc2,Sundial (base),mps,19.339157104492188,8820.0,768.0
+embeddings/nasa_ext/layup2_bc2,Chronos-2,mps,,,
+embeddings/nasa_ext/layup2_bc2,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup2_bc2,TiRex,mps,,,
+embeddings/nasa_ext/layup2_bc2,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup2_bc2,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup2_bc2,TTM-R2,mps,,,
+embeddings/nasa_ext/layup2_bc2,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup2_bc2,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup2_bc3,Sundial (base),mps,16.221914052963257,7308.0,768.0
+embeddings/nasa_ext/layup2_bc3,Chronos-2,mps,,,
+embeddings/nasa_ext/layup2_bc3,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup2_bc3,TiRex,mps,,,
+embeddings/nasa_ext/layup2_bc3,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup2_bc3,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup2_bc3,TTM-R2,mps,,,
+embeddings/nasa_ext/layup2_bc3,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup2_bc3,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup3_bc1,Sundial (base),mps,35.42539119720459,16128.0,768.0
+embeddings/nasa_ext/layup3_bc1,Chronos-2,mps,,,
+embeddings/nasa_ext/layup3_bc1,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup3_bc1,TiRex,mps,,,
+embeddings/nasa_ext/layup3_bc1,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup3_bc1,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup3_bc1,TTM-R2,mps,,,
+embeddings/nasa_ext/layup3_bc1,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup3_bc1,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup3_bc2,Sundial (base),mps,25.929563760757446,11844.0,768.0
+embeddings/nasa_ext/layup3_bc2,Chronos-2,mps,,,
+embeddings/nasa_ext/layup3_bc2,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup3_bc2,TiRex,mps,,,
+embeddings/nasa_ext/layup3_bc2,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup3_bc2,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup3_bc2,TTM-R2,mps,,,
+embeddings/nasa_ext/layup3_bc2,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup3_bc2,Moirai 2.0 (small),cpu,,,
+embeddings/nasa_ext/layup3_bc3,Sundial (base),mps,24.849350214004517,11340.0,768.0
+embeddings/nasa_ext/layup3_bc3,Chronos-2,mps,,,
+embeddings/nasa_ext/layup3_bc3,Chronos-Bolt (base),mps,,,
+embeddings/nasa_ext/layup3_bc3,TiRex,mps,,,
+embeddings/nasa_ext/layup3_bc3,MOMENT-1 (base),mps,,,
+embeddings/nasa_ext/layup3_bc3,Mantis-8M,cpu,,,
+embeddings/nasa_ext/layup3_bc3,TTM-R2,mps,,,
+embeddings/nasa_ext/layup3_bc3,TimesFM 2.5,mps,,,
+embeddings/nasa_ext/layup3_bc3,Moirai 2.0 (small),cpu,,,
+embeddings/ogw1_baselines,Chronos-2,cpu,39.573569774627686,6480.0,768.0
+embeddings/ogw1_baselines,Chronos-Bolt (base),cpu,22.352055072784424,6480.0,768.0
+embeddings/ogw1_baselines,TiRex,cpu,681.2483320236206,6480.0,6144.0
+embeddings/ogw1_baselines,MOMENT-1 (base),cpu,46.13542103767395,6480.0,768.0
+embeddings/ogw1_baselines,Mantis-8M,cpu,10.521545886993408,6480.0,256.0
+embeddings/ogw1_baselines,TTM-R2,cpu,4.380577802658081,6480.0,384.0
+embeddings/ogw1_baselines,TimesFM 2.5,mps,7.808989763259888,6480.0,1280.0
+embeddings/ogw1_baselines,Sundial (base),mps,4.851728916168213,6480.0,768.0
+embeddings/ogw1_baselines,Moirai 2.0 (small),cpu,20.474086046218872,6480.0,384.0
+embeddings/ogw1_residuals,Chronos-2,cpu,18.440696954727173,3024.0,768.0
+embeddings/ogw1_residuals,Chronos-Bolt (base),cpu,10.322152853012085,3024.0,768.0
+embeddings/ogw1_residuals,TiRex,cpu,356.66775703430176,3024.0,6144.0
+embeddings/ogw1_residuals,MOMENT-1 (base),cpu,22.090807914733887,3024.0,768.0
+embeddings/ogw1_residuals,Mantis-8M,cpu,5.092250823974609,3024.0,256.0
+embeddings/ogw1_residuals,TTM-R2,cpu,2.2248990535736084,3024.0,384.0
+embeddings/ogw1_residuals,TimesFM 2.5,mps,3.834404230117798,3024.0,1280.0
+embeddings/ogw1_residuals,Sundial (base),mps,2.456576108932495,3024.0,768.0
+embeddings/ogw1_residuals,Moirai 2.0 (small),cpu,8.38391900062561,3024.0,384.0
+embeddings/ogw_temp,Chronos-2,mps,161.05666708946228,34776.0,768.0
+embeddings/ogw_temp,Chronos-Bolt (base),mps,52.17169404029846,34776.0,768.0
+embeddings/ogw_temp,TiRex,mps,519.0425579547882,34776.0,6144.0
+embeddings/ogw_temp,MOMENT-1 (base),mps,142.67862606048584,34776.0,1536.0
+embeddings/ogw_temp,Mantis-8M,cpu,116.74040222167969,34776.0,512.0
+embeddings/ogw_temp,TTM-R2,mps,16.387215852737427,34776.0,384.0
+embeddings/ogw_temp,TimesFM 2.5,mps,147.5091209411621,34776.0,1280.0
+embeddings/ogw_temp,Sundial (base),mps,79.94975781440735,34776.0,768.0
+embeddings/ogw_temp,Moirai 2.0 (small),cpu,132.5525839328766,34776.0,384.0
+embeddings/task3t,TTM-R2,mps,58.99740386009216,370872.0,384.0
+embeddings/task3t,Chronos-Bolt (base),mps,262.6636302471161,370872.0,768.0
+embeddings/task3t,Sundial (base),mps,291.2942190170288,370872.0,768.0
+embeddings/task3t,Mantis-8M,cpu,788.1415548324585,370872.0,256.0
+embeddings/task3t,Moirai 2.0 (small),cpu,1151.385371208191,370872.0,384.0
+embeddings/task3t,MOMENT-1 (base),mps,545.0237197875977,370872.0,768.0
+embeddings/task3t,TimesFM 2.5,mps,530.1544697284698,370872.0,1280.0
+embeddings/task3t,Chronos-2,mps,603.7392308712006,370872.0,768.0
+embeddings/task3t,TiRex,mps,4654.573667049408,370872.0,6144.0
+embeddings_pool/gwtcw,Chronos-2,mps,,,
+embeddings_pool/gwtcw,Chronos-Bolt (base),mps,,,
+embeddings_pool/gwtcw,TiRex,mps,,,
+embeddings_pool/gwtcw,MOMENT-1 (base),mps,,,
+embeddings_pool/gwtcw,Mantis-8M,cpu,,,
+embeddings_pool/gwtcw,TTM-R2,mps,,,
+embeddings_pool/gwtcw,TimesFM 2.5,mps,,,
+embeddings_pool/gwtcw,Sundial (base),mps,,,
+embeddings_pool/gwtcw,Moirai 2.0 (small),cpu,,,
+embeddings_pool/nasa,Sundial (base),mps,33.73164391517639,15624.0,768.0
+embeddings_pool/nasa,Chronos-2,mps,,,
+embeddings_pool/nasa,Chronos-Bolt (base),mps,,,
+embeddings_pool/nasa,TiRex,mps,,,
+embeddings_pool/nasa,MOMENT-1 (base),mps,,,
+embeddings_pool/nasa,Mantis-8M,cpu,,,
+embeddings_pool/nasa,TTM-R2,mps,,,
+embeddings_pool/nasa,TimesFM 2.5,mps,,,
+embeddings_pool/nasa,Moirai 2.0 (small),cpu,,,
+embeddings_pool/ogw1_baselines,Chronos-2,mps,,,
+embeddings_pool/ogw1_baselines,Chronos-Bolt (base),mps,,,
+embeddings_pool/ogw1_baselines,TiRex,mps,,,
+embeddings_pool/ogw1_baselines,MOMENT-1 (base),mps,,,
+embeddings_pool/ogw1_baselines,Mantis-8M,cpu,,,
+embeddings_pool/ogw1_baselines,TTM-R2,mps,,,
+embeddings_pool/ogw1_baselines,TimesFM 2.5,mps,,,
+embeddings_pool/ogw1_baselines,Sundial (base),mps,,,
+embeddings_pool/ogw1_baselines,Moirai 2.0 (small),cpu,,,
+embeddings_pool/ogw1_residuals,Chronos-2,mps,,,
+embeddings_pool/ogw1_residuals,Chronos-Bolt (base),mps,,,
+embeddings_pool/ogw1_residuals,TiRex,mps,,,
+embeddings_pool/ogw1_residuals,MOMENT-1 (base),mps,,,
+embeddings_pool/ogw1_residuals,Mantis-8M,cpu,,,
+embeddings_pool/ogw1_residuals,TTM-R2,mps,,,
+embeddings_pool/ogw1_residuals,TimesFM 2.5,mps,,,
+embeddings_pool/ogw1_residuals,Sundial (base),mps,,,
+embeddings_pool/ogw1_residuals,Moirai 2.0 (small),cpu,,,

@@ -1,0 +1,56 @@
+a,b,diff,n_specimens,p_signflip
+Chronos-2,Chronos-Bolt (base),-0.09319618927266674,4,0.125
+Chronos-2,MOMENT-1 (base),-0.07114665724093866,4,0.125
+Chronos-2,Mantis-8M,-0.09563234065120757,4,0.125
+Chronos-2,Moirai 2.0 (small),-0.10548654274871327,4,0.125
+Chronos-2,Raw signal | baseline subtraction (1 - correlation),-0.08137190598792424,4,0.125
+Chronos-2,Raw signal | same-path distance,-0.03669114347127736,4,0.625
+Chronos-2,Sundial (base),-0.10800897243818158,4,0.125
+Chronos-2,TTM-R2,-0.08703978573903101,4,0.125
+Chronos-2,TiRex,-0.09318875160844761,4,0.125
+Chronos-2,TimesFM 2.5,-0.011367576958031811,4,0.625
+Chronos-Bolt (base),MOMENT-1 (base),0.022049532031728075,4,0.375
+Chronos-Bolt (base),Mantis-8M,-0.002436151378540835,4,0.875
+Chronos-Bolt (base),Moirai 2.0 (small),-0.01229035347604654,4,0.125
+Chronos-Bolt (base),Raw signal | baseline subtraction (1 - correlation),0.011824283284742498,4,1.0
+Chronos-Bolt (base),Raw signal | same-path distance,0.056505045801389375,4,0.125
+Chronos-Bolt (base),Sundial (base),-0.014812783165514848,4,0.125
+Chronos-Bolt (base),TTM-R2,0.006156403533635724,4,0.75
+Chronos-Bolt (base),TiRex,7.4376642191231745e-06,4,1.0
+Chronos-Bolt (base),TimesFM 2.5,0.08182861231463492,4,0.125
+MOMENT-1 (base),Mantis-8M,-0.02448568341026891,4,0.125
+MOMENT-1 (base),Moirai 2.0 (small),-0.034339885507774615,4,0.125
+MOMENT-1 (base),Raw signal | baseline subtraction (1 - correlation),-0.010225248746985577,4,0.125
+MOMENT-1 (base),Raw signal | same-path distance,0.0344555137696613,4,0.375
+MOMENT-1 (base),Sundial (base),-0.03686231519724292,4,0.125
+MOMENT-1 (base),TTM-R2,-0.01589312849809235,4,0.25
+MOMENT-1 (base),TiRex,-0.022042094367508952,4,0.375
+MOMENT-1 (base),TimesFM 2.5,0.05977908028290685,4,0.125
+Mantis-8M,Moirai 2.0 (small),-0.009854202097505704,4,0.875
+Mantis-8M,Raw signal | baseline subtraction (1 - correlation),0.014260434663283333,4,0.25
+Mantis-8M,Raw signal | same-path distance,0.05894119717993021,4,0.125
+Mantis-8M,Sundial (base),-0.012376631786974013,4,0.125
+Mantis-8M,TTM-R2,0.008592554912176559,4,0.125
+Mantis-8M,TiRex,0.0024435890427599583,4,0.75
+Mantis-8M,TimesFM 2.5,0.08426476369317576,4,0.125
+Moirai 2.0 (small),Raw signal | baseline subtraction (1 - correlation),0.024114636760789038,4,0.25
+Moirai 2.0 (small),Raw signal | same-path distance,0.06879539927743591,4,0.125
+Moirai 2.0 (small),Sundial (base),-0.0025224296894683085,4,0.25
+Moirai 2.0 (small),TTM-R2,0.018446757009682263,4,0.125
+Moirai 2.0 (small),TiRex,0.012297791140265663,4,0.125
+Moirai 2.0 (small),TimesFM 2.5,0.09411896579068146,4,0.125
+Raw signal | baseline subtraction (1 - correlation),Raw signal | same-path distance,0.04468076251664688,4,0.125
+Raw signal | baseline subtraction (1 - correlation),Sundial (base),-0.026637066450257346,4,0.125
+Raw signal | baseline subtraction (1 - correlation),TTM-R2,-0.005667879751106775,4,0.875
+Raw signal | baseline subtraction (1 - correlation),TiRex,-0.011816845620523375,4,0.75
+Raw signal | baseline subtraction (1 - correlation),TimesFM 2.5,0.07000432902989243,4,0.125
+Raw signal | same-path distance,Sundial (base),-0.07131782896690422,4,0.125
+Raw signal | same-path distance,TTM-R2,-0.05034864226775365,4,0.125
+Raw signal | same-path distance,TiRex,-0.05649760813717025,4,0.125
+Raw signal | same-path distance,TimesFM 2.5,0.02532356651324555,4,0.5
+Sundial (base),TTM-R2,0.02096918669915057,4,0.125
+Sundial (base),TiRex,0.014820220829733971,4,0.125
+Sundial (base),TimesFM 2.5,0.09664139548014977,4,0.125
+TTM-R2,TiRex,-0.0061489658694166005,4,0.625
+TTM-R2,TimesFM 2.5,0.0756722087809992,4,0.125
+TiRex,TimesFM 2.5,0.0818211746504158,4,0.125

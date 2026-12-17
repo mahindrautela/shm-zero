@@ -1,0 +1,19 @@
+# Python 3.12. Versions used for the paper (main environment).
+numpy==2.3.5
+scipy==1.17.1
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.11.2
+h5py==3.16.0
+torch==2.11.0
+aeon==1.6.0                  # MiniRocket
+
+# the frozen foundation models
+chronos-forecasting==2.3.2   # Chronos-2, Chronos-Bolt
+tirex-ts==1.4.2              # TiRex
+mantis-tsfm==1.1.0           # Mantis-8M
+granite-tsfm==0.3.12         # TTM-R2
+timesfm==3.0.2               # TimesFM 2.5
+transformers==5.23.0         # Sundial runs through transformers' remote code (checked with this version)
+# MOMENT: install momentfm==0.1.4 separately with --no-deps (its pinned versions clash with the above)
+# Moirai 2: uni2ts==2.0.0 in its own environment (it pins torch 2.4 and numpy 1.26); see README.md
