@@ -1,0 +1,5 @@
+# Added to the two environments of the main pipeline (see ../requirements.txt and README.md).
+# main environment (gwtsfm):
+psutil==7.2.2
+# Moirai 2 environment (gwtsfm-moirai), on top of uni2ts==2.0.0:
+#   pip install psutil==7.2.2 h5py==3.11.0
